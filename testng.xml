@@ -3,9 +3,14 @@
 <suite name="All Test Suite">
     <test verbose="2" preserve-order="true" name="/Users/siddhantarora/AutomationTest/InterviewPrep2">
         <classes>
-            <class name="tests.SampleTest">
+            <class name="tests.LoginTest">
                 <methods>
-                    <include name="verifyTitle"/>
+                    <include name="validLoginTest"/>
+                </methods>
+            </class>
+            <class name="tests.LoginTestWithAI">
+                <methods>
+                    <include name="loginTestWithFakerAndAI"/>
                 </methods>
             </class>
         </classes>
